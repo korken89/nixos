@@ -41,6 +41,7 @@
     gh
 
     # Editors/IDEs
+    antigravity-cli
     claude-code
     codex
 
