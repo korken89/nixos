@@ -2,6 +2,7 @@
 {
   home.packages = with pkgs; [
     # CLI Tools & Utilities
+    bat
     btop
     coreutils-full
     curl

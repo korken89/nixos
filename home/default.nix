@@ -16,6 +16,7 @@ in
     ./gtk.nix
     ./helix.nix
     ./herdr.nix
+    ./md-tui.nix
     ./notes.nix
     # ./openems.nix
     ./packages/analysis.nix
