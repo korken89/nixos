@@ -365,6 +365,7 @@ binds {
     Mod+Shift+S { spawn "systemctl" "suspend"; }
     Mod+E { spawn "thunar"; }
     Mod+N { spawn "take-notes"; }
+    Mod+A { spawn "audio-output"; }
 
     // You can also use a shell. Do this if you need pipes, multiple commands, etc.
     // Note: the entire command goes as a single argument in the end.

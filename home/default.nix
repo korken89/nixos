@@ -11,6 +11,7 @@ let
 in
 {
   imports = [
+    ./audio.nix
     ./git.nix
     ./gtk.nix
     ./helix.nix
