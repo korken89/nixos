@@ -28,7 +28,7 @@
     # nrf-command-line-tools
     # nrfconnect
     nrf-udev
-    nrfutil
+    # nrfutil
 
     # Rust tools
     cargo-binutils
