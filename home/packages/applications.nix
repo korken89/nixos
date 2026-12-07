@@ -8,14 +8,14 @@ let
   solidcraft =
     let
       pname = "solidcraft";
-      version = "0.46.2";
+      version = "0.57.0";
       arch = lib.head (lib.splitString "-" system);
       src = pkgs.fetchurl {
         url = "https://github.com/tangency-labs/solidcraft/releases/download/v${version}/solidcraft-${version}-linux-${arch}.AppImage";
         hash =
           {
-            x86_64 = "sha256-w4hgVGKVaToClUUzwGDSzWhbfikFmj7JzIB77JVCLnM=";
-            aarch64 = "sha256-LZHGKuWHFEGRGJmrdVLYrpDGVAu+vH8OsG4weLXl7FM=";
+            x86_64 = "sha256-UhmLsdnc1asTSUlRumlVLqxFKThVL66nSMYZ3TsEqFs=";
+            aarch64 = "sha256-1uYBV0zQRdj7dB5PtKo6pRVuu1ey+hbVg+9mV7Nj3Ps=";
           }
           .${arch};
       };
