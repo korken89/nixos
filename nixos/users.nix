@@ -13,6 +13,7 @@
         "audio"
         "dialout"
         "docker"
+        "lp"
         "networkmanager"
         "plugdev"
         "wheel"
