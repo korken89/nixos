@@ -18,6 +18,7 @@ in
     ./helix.nix
     ./herdr.nix
     ./md-tui.nix
+    ./mime.nix
     ./notes.nix
     # ./openems.nix
     ./packages/analysis.nix
