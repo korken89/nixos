@@ -44,12 +44,19 @@ function la -d 'alias ls -la'
     ls -la $argv
 end
 
-function nrs -d 'nixos-rebuild switch with nom'
+function __nixos_rebuild_nvd -d 'nixos-rebuild with nom, then nvd diff against the running system'
+    set -l old (readlink -f /run/current-system)
     sudo -v
-    sudo nixos-rebuild switch $argv --log-format internal-json &| nom --json
+    sudo nixos-rebuild $argv --log-format internal-json &| nom --json
+    set -l rebuild_status $pipestatus[1]
+    test $rebuild_status -eq 0; or return $rebuild_status
+    nvd diff $old /nix/var/nix/profiles/system
 end
 
-function nrb -d 'nixos-rebuild boot with nom'
-    sudo -v
-    sudo nixos-rebuild boot $argv --log-format internal-json &| nom --json
+function nrs -d 'nixos-rebuild switch with nom and nvd'
+    __nixos_rebuild_nvd switch $argv
+end
+
+function nrb -d 'nixos-rebuild boot with nom and nvd'
+    __nixos_rebuild_nvd boot $argv
 end
