@@ -14,6 +14,11 @@
   # deprecated auto-detection
   home.pointerCursor.enable = true;
 
+  # TODO: Remove when nix-community/stylix#2537 is merged, the stylix opencode target selects
+  # the theme in `tui`, which OpenCode 2 ignores
+  programs.opencode.tui = lib.mkForce { };
+  programs.opencode.cli.theme.name = "stylix";
+
   stylix = {
     enable = true;
     polarity = "dark";

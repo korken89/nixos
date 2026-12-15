@@ -1,4 +1,5 @@
 {
+  config,
   pkgs,
   lib,
   ...
@@ -15,6 +16,13 @@
   programs.rofi.enable = true;
 
   stylix.targets.rofi.enable = true;
+
+  # TODO: Remove when nix-community/stylix#2554 is merged, the stylix rofi target sets the
+  # deprecated `programs.rofi.font`
+  stylix.targets.rofi.fonts.enable = false;
+  programs.rofi.settings.font =
+    with config.stylix.fonts;
+    "${monospace.name} ${toString sizes.popups}";
 
   # XWayland
   imports = [ ./xwayland-satellite.nix ];
