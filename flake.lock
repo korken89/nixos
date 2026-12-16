@@ -216,6 +216,22 @@
         "type": "github"
       }
     },
+    "md-tui": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797369180,
+        "narHash": "sha256-XVdn39335cB2iL+R/QluDaJIAE15oUTUHM86YVWrSHU=",
+        "owner": "henriklovhaug",
+        "repo": "md-tui",
+        "rev": "97f8c7e6ff4afe189d220004aa17438dd5c50948",
+        "type": "github"
+      },
+      "original": {
+        "owner": "henriklovhaug",
+        "repo": "md-tui",
+        "type": "github"
+      }
+    },
     "niri-flake": {
       "inputs": {
         "niri-stable": [
@@ -427,6 +443,7 @@
         "disko": "disko",
         "hardware": "hardware",
         "home-manager": "home-manager",
+        "md-tui": "md-tui",
         "niri-flake": "niri-flake",
         "niri-stable": "niri-stable",
         "nix-index-database": "nix-index-database",

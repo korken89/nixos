@@ -42,6 +42,11 @@
       inputs.niri-stable.follows = "niri-stable";
     };
     niri-stable.url = "github:YaLTeR/niri/v25.02";
+
+    md-tui = {
+      url = "github:henriklovhaug/md-tui";
+      flake = false;
+    };
   };
 
   outputs =
@@ -80,6 +85,7 @@
       overlays = [
         # (import ./overlays/openems.nix)
         (import ./overlays/mattermost-desktop.nix)
+        (import ./overlays/md-tui.nix inputs.md-tui)
       ];
 
       mkHost =
