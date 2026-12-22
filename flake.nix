@@ -84,7 +84,7 @@
 
       overlays = [
         # (import ./overlays/openems.nix)
-        (import ./overlays/mattermost-desktop.nix)
+        # (import ./overlays/mattermost-desktop.nix)
         (import ./overlays/md-tui.nix inputs.md-tui)
       ];
 
