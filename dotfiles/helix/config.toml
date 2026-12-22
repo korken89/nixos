@@ -41,3 +41,7 @@ C-g = [":new", ":insert-output lazygit", ":buffer-close!", ":redraw"]
 A-S-f = [":pipe rustfmt --config wrap_comments=true"]
 # "space" = { q = ":q" }
 # A-w = ":w"
+
+[keys.normal.g]
+# Open the first markdown image on the line in the default viewer
+o = ["extend_to_line_bounds", ''':pipe-to cd "$(dirname "%{buffer_name}")" && f=$(grep -oP '!\[[^]]*\]\(\K[^)\s]+' | head -n1) && [ -n "$f" ] && setsid -f xdg-open "$f" >/dev/null 2>&1''', "collapse_selection"]
