@@ -40,11 +40,11 @@ let
   bambu-studio =
     let
       pname = "bambu-studio";
-      version = "02.09.01.70";
-      build = "20261103183404";
+      version = "02.09.02.65";
+      build = "20261208142859";
       src = pkgs.fetchurl {
-        url = "https://github.com/bambulab/BambuStudio/releases/download/v${version}/BambuStudio_ubu24-v${version}-${build}.AppImage";
-        hash = "sha256-Zo2rsb5Tx1gYnta8iZNShd6l4K9GIWVGsbr9aILpr/A=";
+        url = "https://github.com/bambulab/BambuStudio/releases/download/v${version}/BambuStudio_ubuntu24.04-v${version}-${build}.AppImage";
+        hash = "sha256-epT+1ehRFX3W7BiHenZX3W1kByhMWSc20xRFVe1bwEw=";
       };
       contents = pkgs.appimageTools.extract { inherit pname version src; };
       gstPlugins = with pkgs.gst_all_1; [
