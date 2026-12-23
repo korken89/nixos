@@ -116,6 +116,8 @@
     optimise.automatic = true;
 
     settings = {
+      # The optimise timer is skipped on battery, so also deduplicate on add
+      auto-optimise-store = true;
       experimental-features = [
         "nix-command"
         "flakes"
