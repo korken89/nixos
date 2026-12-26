@@ -155,7 +155,7 @@ here() {
         fail "$note exists, but has no repos: line with '$repo'."
       fi
       create_project_note "$note" "$repo" "$repo"
-      edit_new "$note"
+      edit "$note"
       ;;
     h | have)
       add_to_have "$repo"
