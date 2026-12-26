@@ -47,6 +47,11 @@
       url = "github:henriklovhaug/md-tui";
       flake = false;
     };
+
+    mdr = {
+      url = "github:CleverCloud/mdr";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =

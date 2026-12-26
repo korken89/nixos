@@ -1,4 +1,9 @@
-{ pkgs, ... }:
+{
+  pkgs,
+  inputs,
+  system,
+  ...
+}:
 {
   home.packages = with pkgs; [
     # Writing & Documentation
@@ -12,5 +17,6 @@
     markdown-oxide
     marksman
     prettier
+    inputs.mdr.packages.${system}.default # nixpkgs mdr is another tool
   ];
 }
