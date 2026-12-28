@@ -39,6 +39,10 @@ other-lines = "warning"
 [keys.normal]
 C-g = [":new", ":insert-output lazygit", ":buffer-close!", ":redraw"]
 A-S-f = [":pipe rustfmt --config wrap_comments=true"]
+
+[keys.normal.space]
+m = ":sh mdr -b web %{buffer_name} >/dev/null 2>&1 &"
+i = "@:insert-output<space>figure-for-notes<space>"
 # "space" = { q = ":q" }
 # A-w = ":w"
 

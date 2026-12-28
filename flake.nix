@@ -49,7 +49,13 @@
     };
 
     mdr = {
-      url = "github:CleverCloud/mdr";
+      # Fork with SVG dark mode and reload without focus, until merged upstream.
+      url = "github:korken89/mdr/notes";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    figure-for-notes = {
+      url = "github:korken89/figure-for-notes";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
